@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "898400204645",
+    "firebase_url": "https://expensify-d54d7-default-rtdb.firebaseio.com",
+    "project_id": "expensify-d54d7",
+    "storage_bucket": "expensify-d54d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:898400204645:android:a31da2901866de99d9138c",
+        "android_client_info": {
+          "package_name": "com.example.expensify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBK_lRKBg-mmO8P3BlIw3ZZZ1_xA6qOyzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
